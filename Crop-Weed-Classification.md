@@ -1,6 +1,5 @@
 We have implemented 2 models: UNet and Bonnet on 2 different datasets namely [CWFID](https://github.com/cwfid/dataset) & [Bonn](https://www.ipb.uni-bonn.de/data/sugarbeets2016/). These models were trained and tested using different loss functions on both datasets. All the versions can be viewed [here](https://drive.google.com/drive/folders/16wHizQLTrXTKt59O6-DNr-EGAphEu4b1?usp=sharing).
 
-## Project Report
 For getting deeper insight of the module, access the entire project report [here](https://github.com/Dhruv2012/Autonomous-Farm-Robot/blob/master/Documents/Research%20Papers/Crop_Weed_Classification/1709.06764.pdf).
 
 ## Scripts
