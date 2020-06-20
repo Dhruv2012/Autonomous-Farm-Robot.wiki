@@ -21,7 +21,7 @@ AGRIBOT has been developed with the aim of huge scope in the Agricultural field.
 **Note**: Due to COVID-19 we couldn't able to validate our design in realtime scenario, so we have simulated sensor data to work with our prototype with the help of Gazebo plugins.   
 
 ### Sensor Modelling 
-We have modelled 4 sensors such as GPS, IMU, Magnetometer, Camera. Parameters are taken from hector gazebo packages. For more details of how to model different sensors and error model, you refer our report from [home](https://github.com/Dhruv2012/Autonomous-Farm-Robot/wiki). For details about plugins refer [Gazebo tutorials](http://gazebosim.org/tutorials?tut=ros_gzplugins) & [hector_gazebo_pkg](http://wiki.ros.org/hector_gazebo_plugins). Simulated results are attached below.
+We have modelled 4 sensors such as GPS, IMU, Magnetometer, Camera. Parameters are taken from hector gazebo packages. For more details of how to model different sensors and error model, refer our report at `Documents/G-13 UG Project Report.pdf` in the repository. For details about plugins refer [Gazebo tutorials](http://gazebosim.org/tutorials?tut=ros_gzplugins) & [hector_gazebo_pkg](http://wiki.ros.org/hector_gazebo_plugins). Simulated results are attached below.
 
 <p>
 
