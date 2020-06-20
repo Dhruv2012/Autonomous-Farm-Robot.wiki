@@ -60,9 +60,10 @@ $ rqt
 ```
 Then select plugins/visualization/plots and select topics to view.  
 
-2. Load AGRIBOT into gazebo environment using launch file provided in `agribot_description/launch/`. 
+2. Load AGRIBOT into gazebo environment using launch file provided in `agribot_description/launch/`. Also start mapviz for visualization.
 ```
 $ roslaunch agribot_description my_world.launch 
+$ roslaunch mapviz mapviz.launch 
 ```
 
 3. Now we can select GPS location of destination by traversing through field as GPS location varies time to time. We can use teleop operation or shortcut provided in GAZEBO API to collect GPS locations. Once we have GPS locations then first feed that location into external terminal. Now we can run scripts from `autonomous_drive
@@ -73,3 +74,6 @@ $ python autonomous_drive.py
 ``` 
 
 ### Reference Links for more information:
+1. Programming Robots with ROS by Morgan Quigley, Brian Gerkey & William D. Smart
+2. ROS Robotics By Example by Carol Fairchild & Dr. Thomas L. Harman 
+3. [Simulation](https://blog.generationrobots.com/en/robotic-simulation-scenarios-with-gazebo-and-ros/)
