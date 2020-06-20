@@ -35,10 +35,11 @@ Make sure these models are copied into `~/.gazebo/models`. You can check by GAZE
 
 ### 1. Teleoperation 
 The first step is using Keyboard_teleop node to control AGRIBOT in GAZEBO. Using teleop we can check functionality of AGRIBOT using ROS tools such as rostopic visualization, rosmsg, and through rqt. You can use any other teleop method in joy pkg.
-1. Load AGRIBOT into gazebo environment using launch file provided in `agribot_description/launch/`. Here we have created farming environment by integrating different models from GAZEBO_MODEL_LIBRARY. You can use `empty_world` by changing path in launch file.
+1. Load AGRIBOT into gazebo environment using launch file provided in `agribot_description/launch/`. Here we have created farming environment by integrating different models from GAZEBO_MODEL_LIBRARY. You can use `empty_world` by changing path in launch file. Avoid external terminals to provide goal location.
 ```
 $ roslaunch agribot_description my_world.launch 
-``` 
+```
+ 
 2. Go into teleop_tools pkg and then keyboard_teleop pkg. You can run this node using 2 methods, either rosrun or python2.
 ```
 $ rosrun keyboard_teleop keyboard_teleop.py
@@ -52,7 +53,23 @@ You can visualize topics and plots using rqt_plugins by running `$ rqt`.
 $ roslaunch mapviz mapviz.launch  
 ```
 ### 2. Autonomous Navigation 
+Once we ready with all functionality checks, we can now work with an autonomous task. It is recommended that we first analyze sensor data before starting autonomous task script.
+1. Analyze data from rqt
+```
+$ rqt
+```
+Then select plugins/visualization/plots and select topics to view.  
 
+2. Load AGRIBOT into gazebo environment using launch file provided in `agribot_description/launch/`. 
+```
+$ roslaunch agribot_description my_world.launch 
+```
 
+3. Now we can select GPS location of destination by traversing through field as GPS location varies time to time. We can use teleop operation or shortcut provided in GAZEBO API to collect GPS locations. Once we have GPS locations then first feed that location into external terminal. Now we can run scripts from `autonomous_drive
+/scripts/autonomous_drive.py`. 
+```
+$ cd ~/NAME-OF-WORKSPACE/src/autonomous_drive/scripts
+$ python autonomous_drive.py
+``` 
 
 ### Reference Links for more information:
