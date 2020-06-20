@@ -2,11 +2,11 @@
 AGRIBOT has been developed with the aim of huge scope in the Agricultural field. Through this project, Engineers, roboticists, and scientists can explore and help Agricultural sectors for efficient quality products. With the same aim, we try to build robust, low cost and efficient prototype to solve problems. Here is the list of specifications and Technical attributes of AGRIBOT.    
 </p>
     
-### specifications and Technical attributes :
+### Specifications and Technical attributes :
  | Spec./ Attributes |               Value                       |   
  | ------------------|:-----------------------------------------:|
  | Weight            |             7 Kg (without components)     |
- | Dimention         |              (65,65,40) cm^3              |
+ | Dimension         |              (65,65,40) cm^3              |
  | Battery(Lead Acid)|     7Ah,7C,12V,1.4A max initial current   |
  | Nvidia Jetson Nano|        128 core, 4GB RAM, 4GB GPU         |
  |   GPS             |          UBLOX M8N GPS receiver           |  
