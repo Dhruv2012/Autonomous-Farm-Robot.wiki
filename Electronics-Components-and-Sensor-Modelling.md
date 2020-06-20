@@ -6,12 +6,12 @@ AGRIBOT has been developed with the aim of huge scope in the Agricultural field.
  | Spec./ Attributes |               Value                       |   
  | ------------------|:-----------------------------------------:|
  | Weight            |             7 Kg (without components)     |
- | Dimension         |              (65,65,40) cm^3              |
+ | Dimensions         |              (65,65,40) cm^3              |
  | Battery(Lead Acid)|     7Ah,7C,12V,1.4A max initial current   |
- | Nvidia Jetson Nano|        128 core, 4GB RAM, 4GB GPU         |
+ | Nvidia Jetson Nano|        4GB Memory, Quadcore Arm A57 CPU, 128 core Maxwell GPU         |
  |   GPS             |          UBLOX M8N GPS receiver           |  
- | MPU 6050          |              6 DOF Acc, Gyro Meter        |
- | RPI 2 Camera      |                                           |
+ | MPU 9265          |          3 axis, 9 DOF Accelerometer, Gyroscope & Magnetometer        |
+ | RPI 2 Camera      |          Sony IMX219 8-megapixel sensor                                 |
  | DC Geared Motor   |             Cytron 30RPM, 12V, 12Kgcm     |
  | Memory Card       |                  64 GB for Jetson         |
  |Cytron Motor Driver|                  Cytron 10A               |
