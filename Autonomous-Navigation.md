@@ -77,3 +77,5 @@ $ python autonomous_drive.py
 1. Programming Robots with ROS by Morgan Quigley, Brian Gerkey & William D. Smart
 2. ROS Robotics By Example by Carol Fairchild & Dr. Thomas L. Harman 
 3. [Simulation](https://blog.generationrobots.com/en/robotic-simulation-scenarios-with-gazebo-and-ros/)
+4. [The Construct youtube channel](https://www.youtube.com/channel/UCt6Lag-vv25fTX3e11mVY1Q/featured)
+5. ROS wiki is best place to learn..!!:punch: :v: 
